@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173e34">
+  <meta name="description" content="Explore a more thoughtful kind of cat and dog boarding with Paws Retreat in Dubai.">
+  <title>Paws Retreat | A little getaway for your best friend</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="topline"><span>Thoughtful stays for cats &amp; dogs</span><span class="topline-location">Made for happy paws in Dubai</span></div>
+  <header class="site-header">
+    <div class="nav-wrap container">
+      <a class="brand" href="#top" aria-label="Paws Retreat home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="currentColor"><ellipse cx="9" cy="9" rx="3" ry="4.2" transform="rotate(-24 9 9)"/><ellipse cx="16" cy="6.5" rx="3" ry="4"/><ellipse cx="23" cy="9" rx="3" ry="4.2" transform="rotate(24 23 9)"/><path d="M6.2 21.2c0-3.1 3-4.4 5-6.5 1.4-1.4 2.8-2.2 4.8-2.2s3.4.8 4.8 2.2c2.1 2.1 5 3.4 5 6.5 0 3-2.1 4.9-4.8 4.9-1.7 0-3.2-.8-5-.8s-3.3.8-5 .8c-2.8 0-4.8-1.9-4.8-4.9Z"/></svg></span>
+        <span class="brand-word">paws<span>retreat</span><small>BOARDING WITH HEART</small></span>
+      </a>
+      <nav id="primary-nav" class="navigation" aria-label="Main navigation">
+        <a href="#suites">Suites</a><a href="#care">Optional services</a><a class="mobile-book-link" href="#find-a-stay">Book a stay</a>
+      </nav>
+      <div class="nav-actions"><button class="text-button account-trigger" data-account-tab="profile" type="button">My profile</button><a class="button button-dark nav-book" href="#find-a-stay">Book a stay</a><button class="mobile-menu-button" id="mobile-menu-button" aria-label="Open menu" aria-controls="primary-nav" aria-expanded="false" type="button"><span></span><span></span><span></span></button></div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero container" id="top">
+      <div class="hero-copy">
+        
+        <h1>A little getaway for your best friend.</h1>
+        <p class="hero-description">A comfy place to curl up, play and be cared for while you're away. Welcome to a better kind of boarding.</p>
+        <div class="hero-actions"><a href="#find-a-stay" class="button button-dark button-large">Book a stay</a></div>
+        <div class="hero-note">For the ones who feel like family.</div>
+      </div>
+      <div class="hero-image-wrap"><img class="hero-image" src="assets/hero-cat-dog.webp" alt="A cat and dog spending time with a carer in a garden"><div class="hero-image-card"><span class="hero-card-icon" aria-hidden="true">♥</span><span><strong>Room to feel at home.</strong><small>Individual suites, thoughtful care.</small></span></div></div>
+    </section>
+
+    <section class="booking-search container" id="find-a-stay" aria-labelledby="search-heading">
+      <div class="booking-search-head"><div><h2 id="search-heading">Find their happy place.</h2></div><p>One pet per suite, always.</p></div>
+      <form id="search-form" class="search-form">
+        <label>Check-in<input id="search-checkin" name="checkin" type="date" required></label>
+        <label>Check-out<input id="search-checkout" name="checkout" type="date" required></label>
+        <label>Pet type<select id="search-species" name="species"><option value="">Any pet</option><option value="Dog">Dog</option><option value="Cat">Cat</option></select></label>
+        <label><span class="field-title">Pet weight <em>(optional)</em></span><span class="weight-input"><input id="search-weight" name="weight" type="number" min="0.1" step="0.1" placeholder="e.g. 12"><span>kg</span></span></label>
+        <button class="button button-coral search-button" type="submit">Find a suite</button>
+      </form><p id="search-error" class="form-error" role="alert" hidden></p>
+    </section>
+
+    <section class="promise-strip" aria-label="What makes a stay special"><div class="container promise-grid"><div><span>Climate-controlled <strong>comfort</strong></span></div><div><span>Dedicated <strong>carers</strong></span></div><div><span>A suite to <strong>call their own</strong></span></div></div></section>
+
+    <section class="section suites-section container" id="suites">
+      <div class="section-heading"><div><h2>Find a suite for every guest.</h2><p>From curious cats to playful pups, there's a cosy corner waiting for every guest.</p></div></div>
+      <div class="suite-toolbar"><div class="filter-chips" role="group" aria-label="Filter suites by type"><button type="button" class="filter-chip active" data-filter="All" aria-pressed="true">All suites</button><button type="button" class="filter-chip" data-filter="Cat Condo" aria-pressed="false">Cat Condo</button><button type="button" class="filter-chip" data-filter="Garden Suite" aria-pressed="false">Garden Suite</button><button type="button" class="filter-chip" data-filter="Deluxe Den" aria-pressed="false">Deluxe Den</button><button type="button" class="filter-chip" data-filter="Cosy Kennel" aria-pressed="false">Cosy Kennel</button></div><p id="results-count" class="results-count" aria-live="polite"></p></div>
+      <p id="type-description" class="type-description" aria-live="polite">Explore all four suite types, each with their own thoughtful touches.</p>
+      <p class="sample-note">Suite names, sizes, carers and prices below are examples for this project.</p>
+      <div id="suite-grid" class="suite-grid" aria-live="polite"></div>
+      <div id="empty-results" class="empty-results" hidden><span aria-hidden="true">⌕</span><h3>No suites match just yet.</h3><p>Try different dates or another suite type.</p><button type="button" id="clear-filters" class="button button-outline">Clear filters</button></div>
+    </section>
+
+    <section class="care-section" id="care"><div class="container care-layout"><div class="care-intro"><h2>Care tailored to your pet.</h2><p>Every pet has their own routine. Add a little extra care, exactly the way they like it.</p><p class="sample-note">Example service prices, charged per service.</p></div><div class="care-cards"><article class="care-card"><h3>Daily walks</h3><p>A little fresh air and a chance to stretch those paws.</p><span>AED 40 <small>/ walk</small></span></article><article class="care-card"><h3>Grooming</h3><p>A little extra pampering for a fresh, happy guest.</p><span>AED 90 <small>/ session</small></span></article><article class="care-card"><h3>Training</h3><p>Time to learn something new with a caring hand.</p><span>AED 120 <small>/ session</small></span></article></div></div></section>
+
+  </main>
+  <footer class="site-footer"><div class="container footer-top"><a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="currentColor"><ellipse cx="9" cy="9" rx="3" ry="4.2" transform="rotate(-24 9 9)"/><ellipse cx="16" cy="6.5" rx="3" ry="4"/><ellipse cx="23" cy="9" rx="3" ry="4.2" transform="rotate(24 23 9)"/><path d="M6.2 21.2c0-3.1 3-4.4 5-6.5 1.4-1.4 2.8-2.2 4.8-2.2s3.4.8 4.8 2.2c2.1 2.1 5 3.4 5 6.5 0 3-2.1 4.9-4.8 4.9-1.7 0-3.2-.8-5-.8s-3.3.8-5 .8c-2.8 0-4.8-1.9-4.8-4.9Z"/></svg></span><span class="brand-word">paws<span>retreat</span><small>BOARDING WITH HEART</small></span></a><p>Thoughtful boarding for the<br>pets who make a house a home.</p><nav aria-label="Footer navigation"><a href="#suites">Suites</a><a href="#care">Extra care</a></nav></div><div class="container footer-bottom"><span>© <span id="current-year"></span> Paws Retreat, Dubai</span><span>MIS group project: sample information and prices</span></div></footer>
+  <noscript><div class="noscript-notice">Please enable JavaScript to search availability and use the booking forms.</div></noscript>
+
+  <dialog id="account-dialog" class="modal" aria-labelledby="account-title"><div class="modal-inner"><div class="modal-header"><div><h2 id="account-title">Your Paws profile</h2></div><button type="button" class="icon-button close-dialog" aria-label="Close profile">×</button></div><p id="account-notice" class="modal-intro">Your details and bookings stay in this browser for this project demo.</p><div class="tabs" role="tablist" aria-label="Your profile"><button type="button" class="tab active" data-tab="profile" role="tab" aria-selected="true" aria-controls="profile-panel">Your details</button><button type="button" class="tab" data-tab="pets" role="tab" aria-selected="false" aria-controls="pets-panel">Your pets</button></div>
+    <section id="profile-panel" class="tab-panel" role="tabpanel"><div id="profile-welcome" class="profile-welcome" hidden></div><form id="owner-form" class="form-grid"><label>First name<input name="firstName" type="text" autocomplete="given-name" required maxlength="60" placeholder="First name"></label><label>Last name<input name="lastName" type="text" autocomplete="family-name" required maxlength="60" placeholder="Last name"></label><label>Mobile number<input name="phone" type="tel" autocomplete="tel" required maxlength="30" placeholder="050 123 4567"></label><label>Email address<input name="email" type="email" autocomplete="email" required maxlength="120" placeholder="you@example.com"></label><div class="form-full form-actions"><button type="submit" class="button button-dark">Save profile</button><button type="button" id="register-owner" class="button button-plain" hidden>Register another owner</button></div></form><p class="fine-print">This browser-only demo has no password protection. Use sample details.</p></section>
+    <section id="pets-panel" class="tab-panel" role="tabpanel" hidden><div class="panel-heading"><div><h3>Your little companions</h3><p>Add each pet who may come to stay.</p></div><button type="button" id="add-pet-toggle" class="button button-outline button-small">+ Add a pet</button></div><div id="pets-list" class="pet-list"></div><form id="pet-form" class="form-grid inset-form" hidden><h3 class="form-full">Add a pet</h3><label>Pet name<input name="name" type="text" required maxlength="60" placeholder="e.g. Milo"></label><label>Species<select name="species" required><option value="">Select one</option><option value="Dog">Dog</option><option value="Cat">Cat</option></select></label><label>Breed<input name="breed" type="text" required maxlength="80" placeholder="e.g. Domestic shorthair"></label><label>Date of birth<input name="birthDate" type="date" required></label><label>Gender<input name="gender" type="text" required maxlength="30" placeholder="Gender"></label><label>Weight (kg)<input name="weight" type="number" min="0.1" step="0.1" required placeholder="e.g. 5.5"></label><div class="form-full form-actions"><button type="submit" class="button button-dark">Save pet</button><button type="button" id="cancel-pet" class="button button-plain">Cancel</button></div></form></section>
+
+  </div></dialog>
+
+  <dialog id="booking-dialog" class="modal" aria-labelledby="booking-title"><div class="modal-inner"><div class="modal-header"><div><h2 id="booking-title">Book their stay</h2></div><button type="button" class="icon-button close-dialog" aria-label="Close booking">×</button></div><div id="selected-suite" class="selected-suite"></div><form id="booking-form"><div class="form-grid"><label class="form-full">Which pet is staying?<select id="booking-pet" name="pet" required></select><small id="pet-compatibility"></small></label><button type="button" id="find-suitable-suites" class="button button-outline button-small form-full" hidden>Find a suitable suite</button><label>Check-in<input id="booking-checkin" name="checkin" type="date" required></label><label>Check-out<input id="booking-checkout" name="checkout" type="date" required></label><p id="booking-error" class="form-error form-full" role="alert" hidden></p></div><div class="booking-extras"><div class="panel-heading"><div><h3>Make their stay special</h3><p>Optional extras, as often as they need.</p></div></div><div id="booking-services" class="service-quantities"></div></div><div id="booking-summary" class="booking-summary" aria-live="polite"></div><div class="form-actions"><button id="confirm-booking" type="submit" class="button button-coral">Confirm demo booking</button><button id="booking-add-pet" type="button" class="button button-plain">Add another pet</button></div><p class="fine-print">This project demo does not take payment or create a reservation at the facility.</p></form></div></dialog>
+
+  <dialog id="success-dialog" class="modal success-modal" aria-labelledby="success-title"><div class="modal-inner"><div class="success-icon" aria-hidden="true">✓</div><h2 id="success-title">Your demo booking is saved.</h2><p id="success-message"></p><div class="success-actions"><button type="button" class="button button-plain close-dialog">Back to exploring</button></div><p class="fine-print">This confirmation is saved only in this browser and does not reserve a suite at the facility.</p></div></dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
